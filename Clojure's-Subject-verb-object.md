@@ -1,5 +1,5 @@
 - Clojure as a natural language
-	- After using clojure for a while, I think clojure is a lot like natural language. clojure puts concepts inside words. A sentence in natural language consists of a subject, a verb and an object. So what are the subject, verb and object of clojure?
+	- After using clojure for a while, I think clojure is a lot like natural language. clojure puts concepts inside words. A sentence in natural language consists of subject, verb and object. So what are the subject, verb and object of clojure?
 
 - Object is immutable value
 	- The object is immutable value, which is the most unique feature of clojure compared to other programming languages. The object is passive and immutable.
