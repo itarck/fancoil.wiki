@@ -18,7 +18,7 @@
 	- Homies is a design pattern that binds the subject identity core and the subject function together. In purpose, homies is the same as an OO object.
 	- Homies is implemented via multi-fn, a function with an implicit subject identity core.
 	- It has three life times, function definition, formal implementation, and identity core injection.
-	-
+	
 	  ``` clojure
 	  	  (defmulti base/subject (fn [core method & args] method))
 	  	  
