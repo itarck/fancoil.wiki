@@ -19,18 +19,18 @@
 	- Homies is implemented via multi-fn, a function with an implicit subject identity core.
 	- It has three life times, function definition, formal implementation, and identity core injection.
 	
-	  ``` clojure
-	  	  (defmulti base/subject (fn [core method & args] method))
+    ``` clojure
+	(defmulti base/subject (fn [core method & args] method))
 	  	  
-	  	  (defmethod base/subject :method-xxx
-	  	  	[core _method & args]
-	  	  	...)
+	(defmethod base/subject :method-xxx
+	    [core _method & args]
+	  	...)
 	  	  
-	  	  (defmethod ig/subject :system/subject
-	  	  	[_ config]
-	  	  	(let [core (init-from config)]
-	  	      	(partial base/subject core)))	
-	  ```
+	(defmethod ig/subject :system/subject
+	    [_ config]
+	    (let [core (init-from config)]
+	        (partial base/subject core)))	
+    ```
 - The difference between "Homies" and OO "Object"
 	- Homies does not extend capabilities by inheritance, but by requiring a file containing  defmethods.
 	- Homies do not find functions by type of Subject, but by dispatching functions, and dispatch values can be multiple.
